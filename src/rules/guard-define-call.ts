@@ -78,8 +78,7 @@ const rule: Rule.RuleModule = {
               node.parent.operator === '!'
             ) {
               let unaryCounter = 0;
-              let unaryNode: ESTree.Node & Rule.NodeParentExtension =
-                node.parent;
+              let unaryNode: Rule.Node = node.parent;
 
               while (unaryNode.type === 'UnaryExpression') {
                 unaryCounter++;

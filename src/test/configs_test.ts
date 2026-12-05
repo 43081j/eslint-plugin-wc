@@ -1,5 +1,6 @@
 import type {ESLint, Linter} from 'eslint';
 import {expect} from 'chai';
+import {describe, it} from 'mocha';
 import {configs} from '../index.js';
 
 type ConfigLike = Linter.FlatConfig | ESLint.ConfigData;
