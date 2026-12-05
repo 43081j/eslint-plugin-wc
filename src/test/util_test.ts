@@ -1,6 +1,7 @@
 import * as util from '../util.js';
 import {parse} from 'espree';
 import {expect} from 'chai';
+import {beforeEach, describe, it} from 'mocha';
 import * as ESTree from 'estree';
 import {Rule} from 'eslint';
 

@@ -1,5 +1,6 @@
 import * as text from '../../util/text.js';
 import {expect} from 'chai';
+import {describe, it} from 'mocha';
 
 describe('text utils', () => {
   describe('toKebabCase', () => {
